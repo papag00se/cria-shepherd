@@ -1,6 +1,6 @@
 # Battery report
 
-Updated: 2026-11-09 02:56 PST
+Updated: 2026-11-14 15:48 PST
 
 ## L0 — Pure proxy — wire translation only — 44%
 
@@ -72,7 +72,7 @@ Updated: 2026-11-09 02:56 PST
 | phi4 | 🔴 6% | 🔴 12% | 🔴 12% | 🔴 12% | 🔴 25% | 🟠 55% | 20% | 18 | 72 | 30.6 |
 | **average** | 🟠 44% | 🟠 54% | 🟠 55% | 🔴 25% | 🟠 59% | 🟡 74% | 52% | 20 | 99 | 45.7 |
 
-## L5 — ASSISTS_ENABLED — steers, periodic gates, detectors, planner — 53%
+## L5 — ASSISTS_ENABLED — steers, periodic gates, detectors, planner — 54%
 
 | model | ruby | go | python | java | node | rust | avg pct | avg min | avg calls | avg tok/s |
 |---|---|---|---|---|---|---|---:|---:|---:|---:|
@@ -83,7 +83,7 @@ Updated: 2026-11-09 02:56 PST
 | k2_horizon_7b | 🟠 45% | 🟡 78% | 🟡 75% | 🔴 25% | 🟡 68% | 🟢 95% | 64% | 24 | 74 | 27.6 |
 | ling3.0_tiny | 🔴 5% | 🟠 40% | 🟡 75% | 🔴 0% | 🟠 40% | 🟢 85% | 41% | 22 | 117 | 108.4 |
 | nemotron-elastic | 🟠 50% | 🔴 10% | 🟡 65% | 🔴 15% | 🟠 35% | 🟠 35% | 35% | 17 | 84 | 68.7 |
-| phi4 | 🔴 2% | 🔴 2% | 🔴 20% | 🔴 0% | 🔴 15% | 🔴 8% | 8% | 22 | 73 | 32.9 |
-| **average** | 🟠 52% | 🟠 53% | 🟡 68% | 🔴 18% | 🟠 58% | 🟡 70% | 53% | 23 | 94 | 53.0 |
+| phi4 | 🔴 5% | 🔴 2% | 🔴 20% | 🔴 8% | 🔴 15% | 🔴 20% | 12% | 27 | 114 | 45.8 |
+| **average** | 🟠 52% | 🟠 53% | 🟡 68% | 🔴 19% | 🟠 58% | 🟡 71% | 54% | 24 | 99 | 54.6 |
 
 Legend: 🟢 ≥85% · 🟡 ≥65% · 🟠 ≥35% · 🔴 <35%; blank = pending/unjudged. Usefulness: share of requested work delivered as useful code. Percentages are independently inference-judged usefulness; averages include judged zeros, exclude failed/unjudged attempts.
